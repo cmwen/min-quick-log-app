@@ -7,10 +7,10 @@ Quick Log is a tag-first Android logging application built with modern Android a
 ## Technology Stack
 
 ### Core Technologies
-- **Language**: Kotlin 1.9+ with language version 2.0
+- **Language**: AGP's built-in Kotlin
 - **Minimum SDK**: Android 24 (Android 7.0)
 - **Target SDK**: Android 34 (Android 14)
-- **Build System**: Gradle 8.11.1 with Kotlin DSL
+- **Build System**: Gradle 9.4.1 with Kotlin DSL and Android Gradle Plugin 9.2.1
 - **Java Version**: 17
 
 ### Key Libraries
